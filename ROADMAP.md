@@ -1,6 +1,6 @@
 # Roadmap
 
-This roadmap is the initial public planning document for FlowDesk.
+This roadmap is the initial public planning document for flodesq.
 
 Because production development occurs in a private repository, this document focuses on validated direction and publicly shareable status updates. Items below represent planning scope and may evolve.
 
