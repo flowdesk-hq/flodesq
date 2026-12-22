@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an improvement to public FlowDesk documentation or repository experience
+about: Suggest an improvement to public flodesq documentation or repository experience
 title: "[Feature] "
 labels: enhancement
 assignees: ''
