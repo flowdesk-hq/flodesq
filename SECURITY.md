@@ -2,15 +2,15 @@
 
 ## Scope
 
-This repository is a public documentation and product showcase repository for FlowDesk.
+This repository is a public documentation and product showcase repository for flodesq.
 
-It does **not** contain FlowDesk production application source code, production infrastructure, or customer data.
+It does **not** contain flodesq production application source code, production infrastructure, or customer data.
 
 ## Reporting a Vulnerability
 
-If you believe you have discovered a security vulnerability related to FlowDesk systems or services, please **do not** report it in a public GitHub issue.
+If you believe you have discovered a security vulnerability related to flodesq systems or services, please **do not** report it in a public GitHub issue.
 
-Use GitHub's private vulnerability reporting capability for this repository when available, or contact the FlowDesk team through an established private channel.
+Use GitHub's private vulnerability reporting capability for this repository when available, or contact the flodesq team through an established private channel.
 
 If no private reporting channel is currently visible, open a minimal public issue requesting a secure contact path **without including vulnerability details**.
 
