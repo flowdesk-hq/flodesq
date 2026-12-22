@@ -1,6 +1,6 @@
 # Product Features
 
-This document outlines the major product areas in FlowDesk. The sections describe intended capabilities and development scope for the platform's public roadmap.
+This document outlines the major product areas in flodesq. The sections describe intended capabilities and development scope for the platform's public roadmap.
 
 ## 1. Unified Inbox
 
