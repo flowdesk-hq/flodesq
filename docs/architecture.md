@@ -1,10 +1,10 @@
 # Architecture Overview
 
-> This document presents the conceptual public architecture for FlowDesk. It is intended to explain system design direction and does not expose private implementation details.
+> This document presents the conceptual public architecture for flodesq. It is intended to explain system design direction and does not expose private implementation details.
 
 ## System Overview
 
-FlowDesk is designed as a multi-tenant SaaS platform where each account operates within scoped authorization and data boundaries. The frontend, application layer, and integrations coordinate to support communications, scheduling, customer management, and revenue operations.
+flodesq is designed as a multi-tenant SaaS platform where each account operates within scoped authorization and data boundaries. The frontend, application layer, and integrations coordinate to support communications, scheduling, customer management, and revenue operations.
 
 ## Frontend Architecture
 
@@ -54,7 +54,7 @@ Tenant isolation is a core design requirement:
 
 ## Security Design Principles
 
-FlowDesk architecture direction emphasizes:
+flodesq architecture direction emphasizes:
 
 - Least-privilege access control
 - Defense-in-depth across authentication, authorization, and data access
