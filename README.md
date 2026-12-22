@@ -16,6 +16,8 @@ One connected workspace for conversations, appointments, customer relationships,
 
 ---
 
+> **Brand update:** FlowDesk is now **flodesq**. Our new name and official website are [flodesq.com](https://flodesq.com).
+
 ## One workspace. Fewer moving parts.
 
 Customer questions, missed calls, bookings, and follow-ups shouldn't live in disconnected tools. **flodesq** is being built to bring your service business's front desk and revenue workflows together—so your team can spend less time switching tabs and more time serving customers.
