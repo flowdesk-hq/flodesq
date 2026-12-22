@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report an issue in this public FlowDesk documentation/showcase repository
+about: Report an issue in this public flodesq documentation/showcase repository
 title: "[Bug] "
 labels: bug
 assignees: ''
