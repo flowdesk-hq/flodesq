@@ -1,6 +1,6 @@
-# Contributing to FlowDesk Public Documentation
+# Contributing to flodesq Public Documentation
 
-Thank you for your interest in improving the FlowDesk public repository.
+Thank you for your interest in improving the flodesq public repository.
 
 ## Contribution Scope
 
@@ -11,7 +11,7 @@ This repository is focused on:
 - Showcase assets and narrative clarity
 - Public issue templates and collaboration workflows
 
-The FlowDesk production application is proprietary and maintained in a separate private repository. Code contributions to private production systems are not accepted through this repository.
+The flodesq production application is proprietary and maintained in a separate private repository. Code contributions to private production systems are not accepted through this repository.
 
 ## How to Contribute
 
@@ -50,4 +50,4 @@ Please ensure pull requests:
 - Avoid marketing exaggeration and unverified performance claims.
 - Keep terminology consistent across files.
 
-We appreciate thoughtful contributions that improve clarity and trust in FlowDesk's public project narrative.
+We appreciate thoughtful contributions that improve clarity and trust in flodesq's public project narrative.
