@@ -1,90 +1,80 @@
 <div align="center">
 
-# FlowDesk
+# flodesq
 
-**AI-Powered Front Desk & Revenue Operations**
+### Your front desk, reimagined.
 
-FlowDesk is a multi-tenant SaaS platform for service businesses that brings communications, scheduling, customer management, automation, and revenue operations into one operational workspace.
+**AI-powered customer communication, booking, and revenue operations for service businesses.**
 
-[Overview](docs/overview.md) • [Features](docs/features.md) • [Architecture](docs/architecture.md) • [Roadmap](ROADMAP.md)
+One connected workspace for conversations, appointments, customer relationships, and the work that keeps your business moving.
+
+[**Explore the website**](https://flodesq.com) · [**Product overview**](docs/overview.md) · [**Features**](docs/features.md) · [**Roadmap**](ROADMAP.md)
+
+![Status: In Development](https://img.shields.io/badge/status-in%20development-7C3AED?style=flat-square) ![Platform: SaaS](https://img.shields.io/badge/platform-SaaS-27272A?style=flat-square)
 
 </div>
 
-## Product Overview
+---
 
-FlowDesk is designed for service-oriented businesses that need to coordinate customer communications, appointment operations, and revenue workflows without relying on disconnected tools.
+## One workspace. Fewer moving parts.
 
-The platform vision is to give teams one place to manage day-to-day front desk operations while improving consistency, responsiveness, and business visibility.
+Customer questions, missed calls, bookings, and follow-ups shouldn't live in disconnected tools. **flodesq** is being built to bring your service business's front desk and revenue workflows together—so your team can spend less time switching tabs and more time serving customers.
 
-## The Problem
+> **Early-stage product:** flodesq is actively in development. This public repository is a product showcase and documentation hub, not the production application's source code. The capabilities described below are product direction, not a claim that every feature is currently available.
 
-Service businesses often operate across fragmented channels and systems:
+## Product preview
 
-- Customer conversations are split across SMS, email, and call records.
-- Scheduling is managed in separate tools with inconsistent availability rules.
-- Customer context is scattered across notes, inboxes, and spreadsheets.
-- Administrative follow-up is manual, time-consuming, and easy to miss.
-- Revenue opportunities can be lost when operational data is incomplete.
+We're preparing real walkthroughs of the flodesq experience. Product screenshots and demos will appear here as they're ready to share.
 
-## The Solution
+<!-- When authentic, sanitized product media is available, add an image or GIF below.
+     Example: ![flodesq inbox preview](assets/inbox.png)
+     Use only media that exists in this repository. -->
 
-FlowDesk is being developed as a unified operations layer that centralizes front desk and revenue workflows. Instead of juggling multiple disconnected systems, teams can coordinate communication, booking, customer records, and follow-up automation from one account-scoped workspace.
+**Coming soon:** a closer look at the Unified Inbox, booking experience, and Command Center.
 
-## Core Capabilities
+[Visit flodesq.com](https://flodesq.com) for the latest public information.
 
-### Unified Inbox
-A centralized conversation layer for SMS, email, templates, attachments, and call records, with account-aware context for each customer interaction.
+## What we're building
 
-### Smart Booking
-Scheduling workflows for appointments, staff assignment, availability rules, service areas, reminders, and calendar-connected operations.
+| Product area | What it's designed to do |
+| :--- | :--- |
+| **Unified Inbox** | Bring SMS, email, and conversation context into a single place. |
+| **AI Front Desk** | Assist with customer responses and routine front-desk workflows. |
+| **Smart Booking** | Coordinate appointments, availability, reminders, and service operations. |
+| **Customer CRM** | Keep customer details, notes, tags, and interaction history connected. |
+| **Workflow Automation** | Streamline repetitive follow-ups and customer communications. |
+| **Revenue Intelligence** | Make it easier to identify trends, missed opportunities, and operational gaps. |
+| **Command Center** | See essential front-desk activity and priorities at a glance. |
 
-### Customer CRM
-Structured customer profiles that connect contact data, addresses, notes, tags, and historical interactions.
+These are **planned and evolving capabilities**; availability will vary throughout development. See the [feature details](docs/features.md) and [public roadmap](ROADMAP.md).
 
-### Workflow Automation
-Operational automations for follow-ups, reminders, and AI-assisted communication workflows intended to reduce manual repetitive work.
+## Built for service businesses
 
-### Revenue Intelligence
-Business analytics and opportunity tracking intended to highlight demand trends, conversion patterns, and revenue-impacting operational gaps.
+flodesq is starting with **mobile detailing businesses**, with a longer-term vision of helping other service teams manage the conversations and workflows that drive growth.
 
-### Command Center
-A unified dashboard experience intended to provide a clear operational snapshot across communications, bookings, and pipeline health.
+## Under the hood
 
-> FlowDesk is actively under development. This repository documents the product direction and architecture scope; it does not imply all capabilities are fully implemented or production-ready.
+The platform is being developed using **Next.js, React, TypeScript, Clerk, Neon PostgreSQL, Twilio, and Cloudflare R2**. It is designed around multi-tenant account boundaries and integrated communications workflows.
 
-## Product Preview
+For technical context, see the [architecture overview](docs/architecture.md).
 
-Authentic screenshots and product demonstrations will be added as development progresses. See [assets/README.md](assets/README.md) for planned visual assets and formatting guidance.
+## Explore
 
-## Technology Stack
-
-| Layer | Technology | Role |
-| --- | --- | --- |
-| Frontend | Next.js App Router, React, TypeScript | Web application UI and account-scoped operational workflows |
-| Authentication | Clerk | Identity, session management, and tenant-aware access control |
-| Database | Neon PostgreSQL | Multi-tenant relational data storage for platform entities |
-| Communications | Twilio | Messaging and communication channel integrations |
-| Object Storage | Cloudflare R2 | File and attachment storage for operational artifacts |
-
-## Architecture
-
-FlowDesk follows a multi-tenant SaaS architecture with account-scoped authorization boundaries across the application layer, data model, and integrated services.
-
-See [docs/architecture.md](docs/architecture.md) for a high-level architecture view and conceptual system diagram.
-
-## Development Status
-
-FlowDesk is under active development. Public progress and planning are tracked in:
-
-- [ROADMAP.md](ROADMAP.md)
-- [CHANGELOG.md](CHANGELOG.md)
-
-## Repository Information
-
-This repository is the public product showcase and technical documentation hub for FlowDesk.
-
-Production application source code, infrastructure configuration, and operational systems are maintained in a separate private repository.
+- [**Website**](https://flodesq.com) — Public product information and early-access updates.
+- [**Product overview**](docs/overview.md) — The problem, the approach, and the platform vision.
+- [**Features**](docs/features.md) — Details on planned product capabilities.
+- [**Roadmap**](ROADMAP.md) — Public development direction and documentation milestones.
+- [**Changelog**](CHANGELOG.md) — Public repository updates.
+- [**Visual assets guide**](assets/README.md) — Requirements for authentic screenshots and demos.
 
 ---
 
-FlowDesk — AI-powered operations for modern service businesses.
+<div align="center">
+
+**flodesq** · One connected front desk for growing service businesses.
+
+[flodesq.com](https://flodesq.com)
+
+<sub>In development · Public showcase repository</sub>
+
+</div>
