@@ -1,12 +1,12 @@
-# FlowDesk Overview
+# flodesq Overview
 
-## What FlowDesk Is
+## What flodesq Is
 
-FlowDesk is an AI-powered front desk and revenue operations platform for service businesses. It is designed as a multi-tenant SaaS system that unifies customer communications, scheduling workflows, customer records, and operational insights.
+flodesq is an AI-powered front desk and revenue operations platform for service businesses. It is designed as a multi-tenant SaaS system that unifies customer communications, scheduling workflows, customer records, and operational insights.
 
 ## Target Customers
 
-FlowDesk is intended for service-oriented organizations that rely on high-quality customer communication and efficient appointment operations, including teams that manage recurring bookings, inbound inquiries, and follow-up workflows.
+flodesq is intended for service-oriented organizations that rely on high-quality customer communication and efficient appointment operations, including teams that manage recurring bookings, inbound inquiries, and follow-up workflows.
 
 ## Problems Being Addressed
 
@@ -20,7 +20,7 @@ Many service businesses operate with fragmented tools and inconsistent processes
 
 ## Product Philosophy
 
-FlowDesk emphasizes:
+flodesq emphasizes:
 
 1. **Operational centralization** — one workspace for front desk and revenue operations.
 2. **Tenant-aware design** — account-scoped authorization and data boundaries.
@@ -38,7 +38,7 @@ FlowDesk emphasizes:
 
 ## Intended Operational Benefits
 
-FlowDesk is intended to help teams:
+flodesq is intended to help teams:
 
 - Respond more consistently across customer channels
 - Reduce administrative burden in scheduling and follow-up workflows
@@ -47,6 +47,6 @@ FlowDesk is intended to help teams:
 
 ## Long-Term Product Direction
 
-FlowDesk is being developed toward a robust system of record and action for service-business operations, where communication, scheduling, customer intelligence, and business performance can be managed together in a reliable, account-isolated platform.
+flodesq is being developed toward a robust system of record and action for service-business operations, where communication, scheduling, customer intelligence, and business performance can be managed together in a reliable, account-isolated platform.
 
 As development progresses, this documentation will continue to reflect validated architecture direction, capability scope, and public-facing product updates.
